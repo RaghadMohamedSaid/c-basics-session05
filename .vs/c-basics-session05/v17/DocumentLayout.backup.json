@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\soedy\\Desktop\\Tawjeh Round 2\\c-basics-session05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C104234-DF5F-4EDA-836D-A4BCC8409A23}|c-basics-session05\\c-basics-session05.csproj|c:\\users\\soedy\\desktop\\tawjeh round 2\\c-basics-session05\\c-basics-session05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C104234-DF5F-4EDA-836D-A4BCC8409A23}|c-basics-session05\\c-basics-session05.csproj|solutionrelative:c-basics-session05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\soedy\\Desktop\\Tawjeh Round 2\\c-basics-session05\\c-basics-session05\\Program.cs",
+              "RelativeDocumentMoniker": "c-basics-session05\\Program.cs",
+              "ToolTip": "C:\\Users\\soedy\\Desktop\\Tawjeh Round 2\\c-basics-session05\\c-basics-session05\\Program.cs",
+              "RelativeToolTip": "c-basics-session05\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:12:00.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
